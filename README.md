@@ -4,7 +4,7 @@ I am a mathematics student interested in algebra, including commutative algebra,
 
 ## Expository Writing
 
-- **Koszul Duality** — Expository UROP report, 9 pages. This set of notes displays my understanding of the duality theories on comodules and contramodules, which is part of the reserach focus of my first individual research project.
+- **Koszul Duality** — Expository UROP report, 9 pages. This set of notes displays my understanding of the duality theories on comodules and contramodules, which is part of the research focus of my first individual research project.
   [Read PDF](duality.pdf)
 
 - **Combinatorial and Stable Model Categories** —
