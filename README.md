@@ -20,4 +20,4 @@ I am a mathematics student interested in algebra, including commutative algebra,
 
 ## CV
 
-[Download my CV](cv.pdf)
+[Download my CV](CV_ZichengYang.pdf)
